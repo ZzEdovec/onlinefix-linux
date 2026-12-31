@@ -5,6 +5,16 @@
 
 # OnlineFix Linux Launcher
 **A simple and convenient launcher for running games with custom multiplayer fixes on Linux**
+## ⚠️ Project Status
+Development is currently on hold due to the atrocious state of the codebase, the complete obsolescence of JavaFX as a GUI toolkit, and JPHP as a programming language (Java 8 support is scheduled to end in 2030, and there have been no signs of active JPHP development since 2020).
+
+Updates will only be released if something breaks due to external changes, such as modifications to Proton packaging or an upgrade to Steam Runtime.
+
+The launcher remains fully functional as of the commit that introduced this README update. Steam Runtime 4.0 is supported. There's nothing to worry about — you can continue using it as usual.
+
+A migration to **Winery**, my brand-new project written in Vala, is planned. Alternatively, I may develop a successor to this launcher with a significantly expanded feature set in the future.
+
+Stay tuned for updates by following my [Telegram channel](https://t.me/queinucentral).
 ## ✨ Features
 - Launch games without manually configuring `WINEDLLOVERRIDES` and other parameters
 - Automatically fetch game covers from Steam
